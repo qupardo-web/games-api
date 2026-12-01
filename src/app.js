@@ -9,6 +9,7 @@ import {
 
 export const app = express();
 
+app.disable("x-powered-by");
 app.use(cors({ origin: /^http:\/\/(localhost|127\.0\.0\.1):\d+$/ }));
 app.use(express.json());
 

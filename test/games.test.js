@@ -14,6 +14,7 @@ describe("games-api", () => {
     assert.equal(response.status, 200);
     assert.equal(response.body.length, 6);
     assert.equal(response.body[0].title, "Echo Realm");
+    assert.equal(response.headers["x-powered-by"], undefined);
   });
 
   test("GET /games?genre=RPG filtra por género", async () => {
